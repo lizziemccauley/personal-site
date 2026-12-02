@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <link href="allcss.css" rel="stylesheet">
+        <title>Elizabeth McCauley | Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Imbue:opsz,wght@10..100,100..900&family=Quattrocento:wght@400;700&family=Space+Mono:wght@400;700&display=swap');
+
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 40px;
+            padding: 40px 50px;
+        }
+
+        .hero-content {
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            min-width: 0;
+            font-size: 17px;
+        }
+
+        .highlight {
+            background: linear-gradient(
+                to top,
+                 #FFEF99 25%,
+                transparent 14%
+                );
+            padding: 0px 5px;
+        }
+
+        .hero-content h2 {
+            font-family: "Imbue", serif;
+            font-weight: 500;
+            margin: 0px;
+            text-align: center;
+            font-size: 40px;
+            color: #0B1D3A; 
+
+        }
+
+        .hero-content p {
+            padding-bottom: 20px;
+            border-bottom: 1px solid black;
+            font-family: "Quattrocento" , serif;
+            border-bottom: none;
+            line-height: 1.6;
+            color: #0B1D3A;
+        }
+
+        .hero-content > .intro-heading {
+            font-size: 55px;
+            font-style: italic;
+            text-align: left;
+            border-bottom: none;
+        }
+
+        .hero-content > .future-heading {
+            background-color: #C8D9EB;
+            border: 2px solid #0B1D3A;
+            padding: 5px 15px;
+            text-align: left;
+            box-shadow: 4px 4px 0 #1B3D6E;
+        }
+
+        .info { 
+            box-sizing: border-box;
+            width: min(90%, 820px);    
+            margin: 0 auto 20px;
+            padding: 16px 28px;
+            background-color: rgba(255, 239, 153, 0.50);
+            border: 2px solid #1e4c96;
+            border-radius: 15px;
+            font-family: "Space Mono", monospace;
+            font-size: 14px;
+            text-align: center;
+            display: flex;
+            position: relative;
+            left: 10px;
+        }
+
+        .hero-content .info p {
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: "Space Mono", monospace;
+        }
+          
+        .hero-profile {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: auto;
+            flex-shrink: 0;
+        }
+
+        .hero-profile img {
+            width: 300px;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+            transition: transform .5s;
+            border: 3px solid #0B1D3A;
+            box-shadow: 7px 7px 0 #1B3D6E;
+        }
+
+        .hero-profile img:hover {
+            transform:scale(103%);
+        }
+
+        .photo-window {
+            border: 2px solid #0B1D3A;
+            box-shadow: 7px 7px 0 #1B3D6E;
+        }
+
+        .photo-header {
+            display: flex;
+            justify-content: space-between;
+            background-color: #0B1D3A;
+            color: white;
+            padding: 8px 12px;
+            font-family: "Space Mono", monospace;
+            font-size: 12px;
+        }
+
+        .photo-window img {
+            border: none;
+            box-shadow: none;
+        }
+
+    
+        .hero-bottom {
+            display: flex;
+            align-items:flex-end;
+            justify-content: left;
+            margin-left: 20px;
+            font-family: "Quattrocento", serif;
+        }
+
+        .edition {
+            border: 2px solid #0B1D3A;
+            background-color: #F8F6F0;
+            box-shadow: 4px 4px 0 #1B3D6E;
+        }
+
+        .edition h2 {
+            background-color: #0B1D3A;
+            color: white;
+            font-family: "Space Mono", monospace;
+            font-size: 16px;
+            text-align: left;
+            padding: 8px 12px;
+        }
+
+        .edition ul {
+            list-style: none;
+            padding: 10px 20px;
+            font-family: "Space Mono", monospace;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .edition li {
+            padding: 8px 0;
+        }
+
+        .edition li + li {
+            border-top: 1px solid #C8D9EB;
+        }
+
+        .hero-btns {
+            display: flex;
+            flex-direction: column;
+            margin-left: 50px;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .hero-btn,
+        .contrast-btn {
+            display: flex;
+            width: 135px;
+            height: 42px;
+            border: 2px solid #0B1D3A;
+            box-shadow: 4px 4px 0 #1B3D6E;
+            font-family: "Space Mono", monospace;
+            color: #0B1D3A;
+            font-size: 14px;
+            text-decoration: none;
+            justify-content: center;
+            align-items: center;
+            transition: 0.5s;
+        }
+
+        .hero-btn {
+            background-color: #FFEF99;
+        }
+
+        .contrast-btn {
+            background-color: #C8D9EB;
+        }
+
+        .contrast-btn:hover,
+        .hero-btn:hover {
+            transform: scale(110%);
+        }
+
+        .future-heading::before {
+            content: ">>";
+            margin-right: 8px;
+            font-family: "Space Mono", monospace;
+            font-size: 22px;
+            color: #0B1D3A;
+        }
+
+    @media (max-width: 1040px) {
+        .hero {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 16px;
+            padding: 24px 20px;
+        }
+
+        .hero-content {
+            display: contents;
+        }
+
+       .hero-content > .intro-heading {
+            order: -2;
+        }
+
+        .hero-profile {
+        order: -1;
+        margin-left: 0;
+        }}
+
+
+</style>
+    </head>
+    <body>
+
+            <header>
+                <!--Navigation Bar-->
+                <div class="header-top">
+                    <span>San Diego State University</span>
+                    <span>Vol. 1</span>
+                    <span>Graduating May 2027</span>
+                </div>
+
+                 <div class="site-title">
+                    <h1>ELIZABETH MCCAULEY  </h1>
+                    <p>Management Information Systems | Business Management & Entrepreneurship  </p>
+                </div>
+
+                <nav>
+                <a class="nav-btn disabled" href="#">Home.exe</a>
+                <a class="nav-btn" href="aboutme.html">About_Me </a>
+                <a class="nav-btn" href="resume.html">Resume.pdf</a>
+                <a class="nav-btn" href="studyabroad.html">Study_Abroad</a>
+                </nav>
+            </header>
+
+            <!--Hero Content-->
+            <main>
+        <section class="hero">
+            <section class="hero-content">
+                <h2 class="intro-heading">Hi, I'm <span class ="highlight">Lizzie</span></h2>
+                    <p><b>I have a passion for creative problem solving,</b> 
+                        where there is opportunity for transforming data 
+                        into actionable business insights. I have experience
+                         in using R, Tableau, and Python to inform strategy
+                          and consulting recommendations.</p> 
+               <h2 class="future-heading">
+                    Stepping into the Future</h2>
+                    <p><b>As I finish up my senior year studying </b> Management 
+                        Information Systems, Business Management, and Entrepreneurship, 
+                        I am looking to go into the consulting or data analytics
+                        field where creative collaboration and innovation 
+                        are encouraged.</p> 
+                
+                        <section class="info">
+                        <span class="info-sparkle">✦</span>
+                    <p><b>I am proud to present my first-ever handcoded project!</b>
+                    This website was a class assignment and I had so much 
+                    fun learning HTML, CSS, and JavaScript to bring it to life. 
+                    Thank you for checking it out!</p>
+                </section>
+            
+            <section class="hero-bottom">
+
+                <!--Bottom Information-->
+                <div class="edition">
+                <h2>Inside this Edition...</h2>
+                    <ul>
+                        <li>01 / Careers and Experience</li>
+                        <li>02 / Tools and Skills</li>
+                        <li>03 / International Studies</li>
+                    </ul>   
+                </div>
+    
+                <div class="hero-btns">
+                    <a class="hero-btn" href="mailto:lmccauley6105@sdsu.edu">Contact Me!</a>
+                    <a href="https://www.linkedin.com/in/elizabethmccauley-/" target="_blank" class="contrast-btn">LinkedIn</a>
+                </div>
+            </section>
+            </section>
+            
+    <section class="hero-profile">
+    <div class="photo-window">
+
+        <div class="photo-header">
+            <span>▣ PROFILE.JPG</span>
+            <span>□ ×</span>
+        </div>
+
+        <img class="hero-img"
+             src="resources.html/McCauleyheadshot.jpg"
+             alt="Headshot of Elizabeth McCauley">
+
+        </div>
+    </section>
+    </section>
+            </main>
+ 
+    <footer>
+            <span>&copy; 2026 - Elizabeth McCauley Personal Project</span> 
+            <span>Coded by Hand</span>                     
+            <span>End of Edition</span>
+    </footer>
+     </body>
+</html>

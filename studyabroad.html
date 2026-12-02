@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <link href="allcss.css" rel="stylesheet">
+        <title>Elizabeth McCauley | Study Abroad</title>
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Imbue:opsz,wght@10..100,100..900&family=Quattrocento:wght@400;700&family=Space+Mono:wght@400;700&display=swap');
+
+
+        .summary h2 {
+            font-family: "Imbue", serif;
+            font-size: 30px;
+            font-weight: 400;
+            margin: 15px 0 10px 20px;
+        }
+
+        .summary-content {
+            display: grid;
+            grid-template-columns: 3fr 2fr;
+            margin: 30px auto;            
+
+        }
+
+        .summary p {
+            font-family: "Quattrocento", serif;
+            font-size: 17px;
+            line-height: 1.5;
+            margin-left: 30px;
+            padding-top: 10px;
+            text-align: left;
+            border-top: 1px solid black;
+        }
+
+        .postcard {
+            width: 300px;
+            align-self: start;
+            margin: 30px;
+            background-color: #C8D9EB;
+            border: 2px solid #0B1D3A;
+            box-shadow: 7px 7px 0 #1B3D6E;
+            transform: rotate(3deg);
+            transition: transform 0.5s;
+        }
+
+        .postcard-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #0B1D3A;
+            color: white;
+            padding: 9px 12px;
+            font-family: "Space Mono", monospace;
+            font-size: 12px;
+        }
+
+        .postcard img {
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .postcard:hover {
+            transform: rotate(0deg) scale(1.05);
+        }
+
+        .top-trips { 
+           background-color: #C8D9EB;
+           color: black;
+           border: 2px solid #1B3D6E;
+           padding: 12px 20px;
+           margin: 25px 0;
+           
+           font-family: "Space Mono", monospace;
+           font-size: 15px;
+           text-align: center;
+        }
+
+        .camera h2 {
+            font-family: "Imbue", serif;
+            font-size: 30px;
+            font-weight: 400;
+            margin: 15px 0 10px 20px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            width: 90%;
+            margin: 30px auto;  
+            gap: 30px;
+        }
+
+        .gallery-card {
+            margin: 0;
+            min-width: 0;
+            background-color: #C8D9EB;
+            border: 2px solid #0B1D3A;
+            box-shadow: 6px 6px 0 #1B3D6E;
+            overflow: hidden;
+        }
+
+        .photo-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            background-color: #0B1D3A;
+            color: white;
+            padding: 9px 12px;
+
+            font-family: "Space Mono", monospace;
+            font-size: 12px;
+        }
+
+        .gallery-card img{
+            display: block;
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            aspect-ratio: 3/4;
+            border: 1.5px solid black;
+            transition: transform .5s;
+        }
+        .gallery-card img:hover {
+            transform:scale(110%);
+        }
+
+        .gallery-card figcaption {
+            padding: 12px;
+            background-color: #C8D9EB;
+            color: #0B1D3A;
+            font-family: "Space Mono", monospace;
+            font-size: 13px;
+            text-align: center;
+        }
+
+         @media (max-width: 1040px) {
+            .summary-content {
+                grid-template-columns: minmax(0, 1fr);
+            }
+            
+        .postcard {
+            grid-row: 1;
+            justify-self: center;
+            width: 90%;
+            max-width: 324px;
+        }
+
+        .postcard img {
+            display: block;
+            box-sizing: border-box;
+            width: 100%;
+            height: auto;
+            margin: 0;
+        }
+    
+}
+
+</style>
+</head>
+    
+<body>
+
+        <header>
+            <!--Navigation Bar-->
+                <div class="header-top">
+                    <span>San Diego State University</span>
+                    <span>Vol. 1</span>
+                    <span>Graduating May 2027</span>
+                </div>
+
+                 <div class="site-title">
+                    <h1>ELIZABETH MCCAULEY  </h1>
+                    <p>Management Information Systems | Business Management & Entrepreneurship  </p>
+                </div>
+
+                <nav>
+                <a class="nav-btn" href="index.html">Home</a>
+                <a class="nav-btn" href="aboutme.html">About Me </a>
+                <a class="nav-btn" href="resume.html">Resume</a>
+                <a class="nav-btn disabled" href="#">Study Abroad</a>
+                </nav>
+
+        </header>
+                <!--Hero Content-->
+            <main>
+        <section class="summary-content">
+            <section class="summary">
+        <h2>Study Abroad - Spring 2026</h2>
+        <p>In the Spring of 2026, I had the opportunity to live abroad in Paris,
+            France, where I attended the Paris School of Business and developed 
+            my knowledge in international strategy and AI application. Alongside 
+            my learning, I had the opportunity to travel to 6 countries and 15 different 
+            cities around Europe and Africa. </p>
+        <p><b>My biggest takeaway </b>was how to navigate the unspoken cultural norms within 
+            the French people, and how different cultures interact in a business setting.
+            The experience also taught me how to adapt to changing travel plans, balancing
+            exploration with class projects, and finding charm in everyday moments.</p>
+        </section> 
+            <div class="postcard">
+                <div class="postcard-header">
+                    <span>▣ PARIS_2026.JPG</span>
+                    <span>─ □ ×</span>
+                </div>
+                    <img src="resources.html/lizzieroni.png"
+                    alt="Lizzie and Roni in the Paris Snow" >
+            </div>
+        </section>
+            <section class="top-trips">
+        <b>TOP_TRIPS:</b>
+    Prague / London / Casablanca / Marrakesh / Porto / Normandy / Nice / Mon Saint Michel
+        </section>
+        
+
+        <!--Photo Gallery -->
+        <section class="camera">
+        <h2>Caught On Camera</h2>
+        <section class="gallery">
+                
+            <figure class="gallery-card a">
+                <div class="photo-header">
+                    <span>▣ PRAGUE.JPG</span>
+                    <span>─ □ ×</span>
+                </div>
+                    <img src="resources.html/praugecastle.png"
+                    alt="Prague Castle" >
+                    <figcaption> 01 / Prague Castle, Czech Republic</figcaption>
+                </figure>
+                
+                <figure class="gallery-card b">
+                    <div class="photo-header">
+                        <span>▣ BUDAPEST.JPG</span>
+                        <span>─ □ ×</span>
+                    </div>
+                    <img src="resources.html/budapestbath.png"
+                    alt="Budapest Bathhouse">
+                    <figcaption> 02 / Széchenyi Thermal Baths, Budapest</figcaption>
+                </figure>
+
+
+                <figure class="gallery-card c">
+                    <div class="photo-header">
+                        <span>▣ SAHARA.JPG</span>
+                        <span>─ □ ×</span>
+                    </div>
+                    <img src="resources.html/saharadesert.jpeg"
+                    alt="Sahara Desert">
+                    <figcaption> 03 / Sahara Desert, Morocco</figcaption>
+                </figure>
+            </section>
+        </section>
+        </main>
+ 
+        <footer>
+            <span>&copy; 2026 - Elizabeth McCauley Personal Project</span> 
+            <span>Coded by Hand</span>                     
+            <span>End of Edition</span>
+    </footer>
+    </body>
+</html>

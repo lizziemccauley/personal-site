@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <link href="allcss.css" rel="stylesheet">
+        <title>Elizabeth McCauley | About</title>
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Imbue:opsz,wght@10..100,100..900&family=Quattrocento:wght@400;700&family=Space+Mono:wght@400;700&display=swap');
+
+
+    .about-me h2 {
+        font-family: "Imbue", serif;
+        font-size: 40px;
+        font-weight: 400;
+        margin: 15px 0 10px 20px;
+    }
+
+    .about-me {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 24px;
+    }
+
+    .about-layout {
+        display: grid;
+        grid-template-columns: 2fr 3fr;
+        gap: 40px;
+        margin: 20px auto 0;
+        align-items: start;
+    }
+
+    .about-highlight {
+    background: linear-gradient(
+        to top,
+        #FFEF99 35%,
+        transparent 35%
+    )
+}
+
+    .about-photo-window {
+        width: 100%;
+        max-width: 350px;
+        box-sizing: border-box;
+        border: 2px solid #0B1D3A;
+        box-shadow: 7px 7px 0 #1B3D6E;
+    }
+
+    .about-photo-window img{
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        transition: transform .5s;
+    }
+
+    .about-photo-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #0B1D3A;
+        color: white;
+        padding: 8px 12px;
+        font-family: "Space Mono", monospace;
+        font-size: 12px;
+    }
+
+    .about-layout img:hover {
+        transform:scale(110%);
+         filter: brightness(1.1);
+    }
+
+    .about-text h3.about-heading {
+        font-family: "Imbue", serif;
+        font-size: 40px;
+        font-weight: 450;
+        color: #0B1D3A;
+        border-bottom: 2px solid #0B1D3A;
+        padding-bottom: 8px;
+        margin: 0;
+    }
+
+    .about-text {
+        margin-right: 10px;
+        gap: 15px;
+        display: flex;
+        flex-direction: column;      
+        text-align: left;
+        font-family: "Quattrocento", serif;
+    }
+
+
+    .about-text h4 {
+        margin: 0 0 12px 0;
+        font-size: 17px;
+        font-style: italic;
+        line-height: 1.4;
+    }
+
+    .about-text p { 
+        font-size: 17px;
+        margin: 0;
+    }
+ 
+    .on-campus {
+        border-top: 1px solid black;
+        padding-top: 15px;
+    }
+
+    .free-time {
+        display: flex;
+        flex-direction: column;
+        margin: 40px auto;
+        justify-content: center;
+        align-items: stretch;
+        width:80%;
+    }
+
+    .free-time h2 {
+        text-align: left;
+        font-family: "Imbue", serif;
+        font-weight: 450;
+        font-size: 30px;
+        margin: 15px 0 10px -30px;
+        padding-bottom: 5px;
+    }
+
+    .hobby-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 25px;
+    }
+
+    .hobby-card {
+        display: flex;
+        flex-direction: column;
+        background-color: #C8D9EB;
+        border: 2px solid #0B1D3A;
+        box-shadow: 4px 4px 0 #1B3D6E;
+        transition: background-color 0.2s, transform 0.2s;
+    }
+
+    .hobby-card:hover {
+        background-color: #E1EBF7;
+    }
+
+    .hobby-card h3 {
+        font-size: 14px; 
+        margin: 12px 15px;
+        text-align: left;
+        font-family: "Space Mono", monospace;
+        color: #0B1D3A;
+    }
+    
+    .hobby-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #0B1D3A;
+        color: white;
+        padding: 6px 10px;
+        font-family: "Space Mono", monospace;
+        font-size: 11px;
+    }
+
+    .hobby-card p {
+        font-family: "Quattrocento", serif;
+        font-size: 15px;
+        line-height: 1.5;
+        margin: 0 15px 15px;
+        text-align: left;
+        }
+
+
+    .lifelong {
+        grid-column: 1 / -1;
+    }
+
+    @media (max-width: 1040px) {
+        .about-me h2 {
+            text-align: center;
+            margin: 15px 0 10px;
+        }
+
+        .about-layout {
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin: 0;
+        }
+
+        .about-layout img {
+            box-sizing: border-box;
+        }
+
+        .about-photo-window {
+            max-width: 350px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .about-text {
+            width: 100%;
+            min-width: 0;
+        }}
+    
+
+</style>
+    </head>
+    <body>
+            <header>
+                <!--Navigation Bar-->
+                <div class="header-top">
+                    <span>San Diego State University</span>
+                    <span>Vol. 1</span>
+                    <span>Graduating May 2027</span>
+                </div>
+
+                 <div class="site-title">
+                    <h1>ELIZABETH MCCAULEY  </h1>
+                    <p>Management Information Systems | Business Management & Entrepreneurship  </p>
+                </div>
+
+                <nav>
+                <a class="nav-btn" href="index.html">Home</a>
+                <a class="nav-btn disabled" href="aboutme.html">About Me </a>
+                <a class="nav-btn" href="resume.html">Resume</a>
+                <a class="nav-btn" href="studyabroad.html">Study Abroad</a>
+                </nav>
+            </header>
+
+            <section class="about-me">
+                <h2>About Me</h2>
+                <div class="about-layout">
+
+                    <div class="about-photo-window">
+                    <div class="about-photo-header">
+                        <span>▣ ABOUT_ME.JPG</span>
+                        <span>─ □ ×</span>
+                    </div>
+                
+
+                <img src="resources.html/DSPRECRUITMENT.png"
+                    alt="My Fraternity brothers and I at an event!">
+                </div>
+                
+
+                <!--Hero Text-->
+                <div class="about-text">
+                <h3 class="about-heading">Where Business Meets Technology </h3>
+                
+                <h4> 
+                    <span class="about-highlight">Interested in innovative industries 
+                    that challenge conventional thinking</span>
+                </h4>
+                <p>I have developed experience in wrangling, transforming,
+                    and interpreting data to make meaningful business decisions;
+                    whether to improve internal software systems, refine external 
+                    marketing campaigns, or forecast future client behaviors.</p>
+                    
+                <p> As I pursue my career, I hope to apply my analytical 
+                    and creative problem-solving skills to develop practical 
+                    solutions, challenge conventional thinking, and contribute
+                    to meaningful innovation in the technology and healthcare 
+                    sectors. </p> 
+                    
+                <div class="on-campus">
+                    <p>
+                    <strong>Activities outside the classroom</strong> include Delta Sigma Pi Professional Fraternity,
+                    Women in Business Org, DataX, and Women in Technology.
+                    </p>
+                </div>
+            </div>
+            </div>
+        </section>
+        
+        
+            <!--Free Time Grid-->
+            <section class="free-time">
+                <h2>In My Free Time...</h2>
+                <div class="hobby-grid">
+                    <div class="hobby-card">
+                    <div class="hobby-header">FILE_01.TXT <span>□ ×</span></div>
+                        <h3>Play Sudoku and Puzzles</h3>
+                         <p>I have a pocket-sized book of 
+                            175 Sudoku puzzles I take everywhere! I like to 
+                            do one every day.
+                        </p></div>
+                    <div class="hobby-card">     
+                    <div class="hobby-header">FILE_02.TXT <span>□ ×</span></div>                   
+                         <h3>Live Music Events</h3>
+                         <p>I have been to 21 concerts and 5 festivals, they
+                            are my happy place! My favorite genre is techno.
+                        </p></div>
+                    <div class="hobby-card">
+                    <div class="hobby-header">FILE_03.TXT <span>□ ×</span></div>
+                        <h3>Read Realistic Fiction and Academia </h3>
+                         <p>I keep an updated Goodreads page, and recently
+                            finished "The Secret History" by Donna Tartt.
+                        </p></div>
+                    <div class="hobby-card">
+                    <div class="hobby-header">FILE_04.TXT <span>□ ×</span></div>
+                        <h3>Movement and Being Outdoors</h3>
+                         <p>I love the gym and all ways to stay active, especially 
+                            exploring new outdoor trails and beaches!
+                        </p></div>
+                    <div class="hobby-card lifelong">
+                    <div class="hobby-header">FILE_05.TXT <span>□ ×</span></div>
+                        <h3>Lifelong Learner</h3>
+                        <p>Last but not least, I am a continuous learner and always 
+                            love discovering new tools and skills that can add value
+                            to my work and passion projects. I have obtained certificates
+                            in <strong>Python Pandas, Microsoft Azure,</strong> and was a 
+                            Fall 2026 participant in <strong>McKinsey Forward</strong>. Ask me 
+                            what my current passion project is at the moment!
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+    <footer>
+            <span>&copy; 2026 - Elizabeth McCauley Personal Project</span> 
+            <span>Coded by Hand</span>                     
+            <span>End of Edition</span>
+    </footer>
+    </body>
+    </html>

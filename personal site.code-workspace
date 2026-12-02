@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "personal site",
+			"path": "."
+		},
+		{
+			"name": "resources.html",
+			"path": "../McCauley_Lizzie_Project1/resources.html"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "personal site"
+	}
+}
